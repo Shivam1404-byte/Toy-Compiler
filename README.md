@@ -3,9 +3,9 @@ A toy compiler in python that lexes, parse , build AST and evaluate expressions
 
 #lexer.py (Tokeniser)
 - take the Mathematical expression as input including only (+,-,/,*,%,parenthesis)
-- separate the operators and operator in the form of sring in a list
+- separate the operators and operator in the form of string in a list
 
-#parser.py (Abstract Syntax tree)\
+#parser.py (Abstract Syntax tree)
 - Create the class to create the nodes of AST and parser to built the AST
 - Take the tokens from the lexer as input
 - peek() --> Allows to access the tokens
@@ -13,16 +13,16 @@ A toy compiler in python that lexes, parse , build AST and evaluate expressions
 - Create a binary tree of tokens according to the precedence
 - parse_expression() --> Handles the +,- operator
 - parse_term() --> Handles the *,/,% operator
-- parse_factor --> Handles the null values , parenthesis precedence and invalid operators
+- parse_factor --> Handles the null values , parenthesis precedence and invalid inputs
 
 #Evaluator.py
 - Take the Abstract Syntax tree from the parser.py as input
-- It' a traversal in the AST
+- It's a traversal in the AST
 - Evalute the Mathematical expression and return the result of the expression
 
 #main.py
 - import lexer,parser,evaluator
-- print the Abstract Sytnax Tree(AST)
+- print the lexers list and Abstract Sytnax Tree(AST)
 - Call all the function and print the result of expression
 
 I build this to try understand How the compiler actually works under the hoods.
@@ -55,15 +55,16 @@ Tech Stack :
 - Python
 - Pure Recursion 
 - Binary Tree
+- No external Lib
 
-Future Plans reagrding he project :-
+Future Plans reagrding this project :-
 - Add variable assignment (x = 5)
 - Add Functions (max())
 - Add Error handling for invalid input
 - Build a Simple REPL
 
 This project taught me recursion, Binary tree (Abstract Syntax tree) to built and traverse in the tree and how the parsing works.
-It's my first step to understanding how the compiler really works as a project real compiler
+It's my first step to make a project: A real compiler
 
 
 
