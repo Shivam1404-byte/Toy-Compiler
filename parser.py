@@ -37,7 +37,7 @@ class Parser:
     def parse_term(self):
         node = self.parse_factor()
 
-        while self.peek() in ('/','*'):
+        while self.peek() in ('/','*','%'):
             op = self.eat()
             right = self.parse_factor()
             node = ASTNode(op,node,right)
